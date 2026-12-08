@@ -13,6 +13,19 @@ By enforcing a 64x spatial downsampling bottleneck $(32 \times 32 \times 3 \righ
 
 ---
 
+## Contents
+
+- [Scientific Problem Formulation](#scientific-problem-formulation)
+- [End-to-End System Architecture](#end-to-end-system-architecture)
+- [Empirical Benchmark & Performance Results](#empirical-benchmark--performance-results)
+- [Visual Reconstruction Demonstrations](#visual-reconstruction-demonstrations)
+- [Project Structure](#project-structure)
+- [Quickstart & CLI Execution](#quickstart--cli-execution)
+- [Python API Usage](#python-api-usage)
+- [Technical Report Reference](#technical-report-reference)
+- [Author & Citation](#author--citation)
+- [License](#license)
+
 ## Scientific Problem Formulation
 
 Image corruption degrades natural pixel manifolds through stochastic perturbations and physical occlusion:
